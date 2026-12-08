@@ -1,3 +1,5 @@
+
+
 \# GitPractice
 
 
@@ -8,9 +10,7 @@ My First Git and GitHub Project.
 
 \## About
 
-This is my first Java project
-
-created while learning Git.
+This is my first Java project created while learning Git and GitHub.
 
 
 
@@ -51,4 +51,6 @@ created while learning Git.
 \## Author
 
 Naveen
+
+
 
